@@ -86,7 +86,57 @@
             </tr>
         </table>
     </section>
+    
+    <section>
+        <h2>Інформація про студента</h2>
 
+        <form action="#" method="get">
+            <p>
+                <label for="surname">Прізвище:</label>
+                <input type="text" id="surname" name="surname">
+            </p>
+
+            <p>
+                <label for="firstname">Ім'я:</label>
+                <input type="text" id="firstname" name="firstname">
+            </p>
+
+            <p>
+                <label for="group">Група:</label>
+                <input type="text" id="group" name="group">
+            </p>
+
+            <p>
+                <label for="course">Курс:</label>
+                <select id="course" name="course">
+                    <option value="1">1 курс</option>
+                    <option value="2">2 курс</option>
+                    <option value="3">3 курс</option>
+                    <option value="4">4 курс</option>
+                </select>
+            </p>
+
+            <p>
+                Форма навчання:
+
+                <input type="radio" id="fulltime" name="study" value="fulltime">
+                <label for="fulltime">Денна</label>
+
+                <input type="radio" id="parttime" name="study" value="parttime">
+                <label for="parttime">Заочна</label>
+            </p>
+
+            <p>
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email">
+            </p>
+
+            <p>
+                <button type="submit">Надіслати</button>
+                <button type="reset">Очистити</button>
+            </p>
+        </form>
+    </section>
 </main>
 
 </body>
